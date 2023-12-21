@@ -1,0 +1,1 @@
+![Architecture](https://github.com/ranjancse26/personally.ai-shopper/blob/60b85123fdf45e3416049e011abe5fc5bfe5f423/Personally.AI%20Shopper%20App%20Architecture%20with%20Gemini%20LLM.png)
